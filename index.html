@@ -1,0 +1,603 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Sparks Motor — Where Legends Live</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Orbitron:wght@400;600;700;900&family=Poppins:wght@300;400;500;600&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+  <!-- ═══════════════════════════════════════════════════════════════ -->
+  <!--  NAVIGATION                                                     -->
+  <!-- ═══════════════════════════════════════════════════════════════ -->
+  <header id="navbar">
+    <nav class="nav-container">
+      <a href="#home" class="nav-logo">
+        <span class="logo-spark">⚡</span>
+        <span class="logo-text">SPARKS<em>MOTOR</em></span>
+      </a>
+      <ul class="nav-links" id="navLinks">
+        <li><a href="#home" class="nav-link active">Home</a></li>
+        <li><a href="#showroom" class="nav-link">Showroom</a></li>
+        <li><a href="#about" class="nav-link">About</a></li>
+        <li><a href="#contact" class="nav-link">Contact</a></li>
+      </ul>
+      <button class="nav-cta" id="openBookingBtn">Book a Visit</button>
+      <button class="hamburger" id="hamburger" aria-label="Toggle menu">
+        <span></span><span></span><span></span>
+      </button>
+    </nav>
+  </header>
+
+  <!-- ═══════════════════════════════════════════════════════════════ -->
+  <!--  HERO                                                           -->
+  <!-- ═══════════════════════════════════════════════════════════════ -->
+  <section id="home" class="hero">
+    <div class="hero-bg">
+      <img src="https://images.unsplash.com/photo-1544636331-e26879cd4d9b?w=1920&q=90&auto=format&fit=crop" alt="Luxury Supercar" class="hero-bg-img" />
+      <div class="hero-overlay"></div>
+      <div class="hero-grid-overlay"></div>
+    </div>
+    <div class="hero-content">
+      <div class="hero-badge reveal-up">PREMIUM MULTI-BRAND SHOWROOM</div>
+      <h1 class="hero-headline reveal-up delay-1">
+        Where<br/><span class="accent-text">Legends</span><br/>Live.
+      </h1>
+      <p class="hero-sub reveal-up delay-2">
+        Hand-curated hypercars, luxury SUVs, and next-gen electric machines. Every vehicle a masterpiece. Every drive, an event.
+      </p>
+      <div class="hero-actions reveal-up delay-3">
+        <button class="btn-primary" onclick="document.getElementById('showroom').scrollIntoView({behavior:'smooth'})">
+          Explore Inventory
+          <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><path d="M5 12h14M12 5l7 7-7 7"/></svg>
+        </button>
+        <button class="btn-ghost" onclick="document.getElementById('about').scrollIntoView({behavior:'smooth'})">Our Story</button>
+      </div>
+      <div class="hero-stats reveal-up delay-4">
+        <div class="stat"><span class="stat-number">200+</span><span class="stat-label">Vehicles</span></div>
+        <div class="stat-divider"></div>
+        <div class="stat"><span class="stat-number">15+</span><span class="stat-label">Brands</span></div>
+        <div class="stat-divider"></div>
+        <div class="stat"><span class="stat-number">98%</span><span class="stat-label">Client Satisfaction</span></div>
+      </div>
+    </div>
+    <div class="hero-scroll-indicator">
+      <span>Scroll</span>
+      <div class="scroll-line"></div>
+    </div>
+  </section>
+
+  <!-- ═══════════════════════════════════════════════════════════════ -->
+  <!--  MARQUEE STRIP                                                  -->
+  <!-- ═══════════════════════════════════════════════════════════════ -->
+  <div class="marquee-strip">
+    <div class="marquee-track">
+      <span>Porsche</span><span class="dot">◆</span>
+      <span>Lamborghini</span><span class="dot">◆</span>
+      <span>Ferrari</span><span class="dot">◆</span>
+      <span>Bugatti</span><span class="dot">◆</span>
+      <span>McLaren</span><span class="dot">◆</span>
+      <span>Rolls-Royce</span><span class="dot">◆</span>
+      <span>Bentley</span><span class="dot">◆</span>
+      <span>Mercedes-AMG</span><span class="dot">◆</span>
+      <span>BMW M</span><span class="dot">◆</span>
+      <span>Audi RS</span><span class="dot">◆</span>
+      <span>Tesla</span><span class="dot">◆</span>
+      <span>Aston Martin</span><span class="dot">◆</span>
+      <!-- duplicate for seamless loop -->
+      <span>Porsche</span><span class="dot">◆</span>
+      <span>Lamborghini</span><span class="dot">◆</span>
+      <span>Ferrari</span><span class="dot">◆</span>
+      <span>Bugatti</span><span class="dot">◆</span>
+      <span>McLaren</span><span class="dot">◆</span>
+      <span>Rolls-Royce</span><span class="dot">◆</span>
+      <span>Bentley</span><span class="dot">◆</span>
+      <span>Mercedes-AMG</span><span class="dot">◆</span>
+      <span>BMW M</span><span class="dot">◆</span>
+      <span>Audi RS</span><span class="dot">◆</span>
+      <span>Tesla</span><span class="dot">◆</span>
+      <span>Aston Martin</span><span class="dot">◆</span>
+    </div>
+  </div>
+
+  <!-- ═══════════════════════════════════════════════════════════════ -->
+  <!--  SHOWROOM / FILTER / GRID                                       -->
+  <!-- ═══════════════════════════════════════════════════════════════ -->
+  <section id="showroom" class="showroom-section">
+    <div class="section-header reveal-up">
+      <span class="section-eyebrow">The Collection</span>
+      <h2 class="section-title">Our <span class="accent-text">Showroom</span></h2>
+      <p class="section-desc">Each vehicle in our collection represents the pinnacle of engineering, design, and performance — sourced directly from manufacturer flagship programs.</p>
+    </div>
+
+    <!-- Filter Bar -->
+    <div class="filter-bar reveal-up">
+      <button class="filter-btn active" data-filter="all">All</button>
+      <button class="filter-btn" data-filter="supercar">Supercars</button>
+      <button class="filter-btn" data-filter="suv">SUVs</button>
+      <button class="filter-btn" data-filter="electric">Electric</button>
+      <button class="filter-btn" data-filter="sedan">Luxury Sedans</button>
+    </div>
+
+    <!-- Car Grid -->
+    <div class="car-grid" id="carGrid">
+
+      <!-- Card 1: Porsche 911 Turbo S -->
+      <article class="car-card" data-category="supercar" data-id="1">
+        <div class="card-image-wrap">
+          <img src="https://images.unsplash.com/photo-1503376780353-7e6692767b70?w=800&q=80&auto=format&fit=crop" alt="Porsche 911 Turbo S" class="card-img" loading="lazy" />
+          <div class="card-badge">Supercar</div>
+          <div class="card-overlay"></div>
+        </div>
+        <div class="card-body">
+          <div class="card-brand">Porsche</div>
+          <h3 class="card-title">911 Turbo S</h3>
+          <div class="card-specs">
+            <div class="spec-item"><span class="spec-icon">⚙</span><span class="spec-val">3.8L Biturbo</span></div>
+            <div class="spec-item"><span class="spec-icon">⚡</span><span class="spec-val">650 hp</span></div>
+            <div class="spec-item"><span class="spec-icon">🏁</span><span class="spec-val">2.7s 0–100</span></div>
+            <div class="spec-item"><span class="spec-icon">🔝</span><span class="spec-val">330 km/h</span></div>
+          </div>
+          <div class="card-footer">
+            <span class="card-price">$230,000</span>
+            <button class="btn-details" data-id="1">View Details</button>
+          </div>
+        </div>
+      </article>
+
+      <!-- Card 2: Tesla Model S Plaid -->
+      <article class="car-card" data-category="electric" data-id="2">
+        <div class="card-image-wrap">
+          <img src="https://images.unsplash.com/photo-1617788138017-80ad40651399?w=800&q=80&auto=format&fit=crop" alt="Tesla Model S Plaid" class="card-img" loading="lazy" />
+          <div class="card-badge electric-badge">Electric</div>
+          <div class="card-overlay"></div>
+        </div>
+        <div class="card-body">
+          <div class="card-brand">Tesla</div>
+          <h3 class="card-title">Model S Plaid</h3>
+          <div class="card-specs">
+            <div class="spec-item"><span class="spec-icon">⚙</span><span class="spec-val">Tri-Motor EV</span></div>
+            <div class="spec-item"><span class="spec-icon">⚡</span><span class="spec-val">1,020 hp</span></div>
+            <div class="spec-item"><span class="spec-icon">🏁</span><span class="spec-val">2.1s 0–100</span></div>
+            <div class="spec-item"><span class="spec-icon">🔝</span><span class="spec-val">322 km/h</span></div>
+          </div>
+          <div class="card-footer">
+            <span class="card-price">$90,000</span>
+            <button class="btn-details" data-id="2">View Details</button>
+          </div>
+        </div>
+      </article>
+
+      <!-- Card 3: Lamborghini Urus S -->
+      <article class="car-card" data-category="suv" data-id="3">
+        <div class="card-image-wrap">
+          <img src="https://images.unsplash.com/photo-1544636331-e26879cd4d9b?w=800&q=80&auto=format&fit=crop" alt="Lamborghini Urus S" class="card-img" loading="lazy" />
+          <div class="card-badge">SUV</div>
+          <div class="card-overlay"></div>
+        </div>
+        <div class="card-body">
+          <div class="card-brand">Lamborghini</div>
+          <h3 class="card-title">Urus S</h3>
+          <div class="card-specs">
+            <div class="spec-item"><span class="spec-icon">⚙</span><span class="spec-val">4.0L Twin-Turbo</span></div>
+            <div class="spec-item"><span class="spec-icon">⚡</span><span class="spec-val">666 hp</span></div>
+            <div class="spec-item"><span class="spec-icon">🏁</span><span class="spec-val">3.5s 0–100</span></div>
+            <div class="spec-item"><span class="spec-icon">🔝</span><span class="spec-val">305 km/h</span></div>
+          </div>
+          <div class="card-footer">
+            <span class="card-price">$240,000</span>
+            <button class="btn-details" data-id="3">View Details</button>
+          </div>
+        </div>
+      </article>
+
+      <!-- Card 4: Mercedes-AMG G63 -->
+      <article class="car-card" data-category="suv" data-id="4">
+        <div class="card-image-wrap">
+          <img src="https://images.unsplash.com/photo-1609521263047-f8f205293f24?w=800&q=80&auto=format&fit=crop" alt="Mercedes-AMG G63" class="card-img" loading="lazy" />
+          <div class="card-badge">SUV</div>
+          <div class="card-overlay"></div>
+        </div>
+        <div class="card-body">
+          <div class="card-brand">Mercedes-AMG</div>
+          <h3 class="card-title">G 63 AMG</h3>
+          <div class="card-specs">
+            <div class="spec-item"><span class="spec-icon">⚙</span><span class="spec-val">4.0L Biturbo V8</span></div>
+            <div class="spec-item"><span class="spec-icon">⚡</span><span class="spec-val">585 hp</span></div>
+            <div class="spec-item"><span class="spec-icon">🏁</span><span class="spec-val">4.5s 0–100</span></div>
+            <div class="spec-item"><span class="spec-icon">🔝</span><span class="spec-val">240 km/h</span></div>
+          </div>
+          <div class="card-footer">
+            <span class="card-price">$180,000</span>
+            <button class="btn-details" data-id="4">View Details</button>
+          </div>
+        </div>
+      </article>
+
+      <!-- Card 5: BMW i7 M70 -->
+      <article class="car-card" data-category="electric" data-id="5">
+        <div class="card-image-wrap">
+          <img src="https://images.unsplash.com/photo-1555215695-3004980ad54e?w=800&q=80&auto=format&fit=crop" alt="BMW i7 M70" class="card-img" loading="lazy" />
+          <div class="card-badge electric-badge">Electric</div>
+          <div class="card-overlay"></div>
+        </div>
+        <div class="card-body">
+          <div class="card-brand">BMW</div>
+          <h3 class="card-title">i7 M70 xDrive</h3>
+          <div class="card-specs">
+            <div class="spec-item"><span class="spec-icon">⚙</span><span class="spec-val">Dual-Motor EV</span></div>
+            <div class="spec-item"><span class="spec-icon">⚡</span><span class="spec-val">659 hp</span></div>
+            <div class="spec-item"><span class="spec-icon">🏁</span><span class="spec-val">3.7s 0–100</span></div>
+            <div class="spec-item"><span class="spec-icon">🔝</span><span class="spec-val">250 km/h</span></div>
+          </div>
+          <div class="card-footer">
+            <span class="card-price">$168,000</span>
+            <button class="btn-details" data-id="5">View Details</button>
+          </div>
+        </div>
+      </article>
+
+      <!-- Card 6: Audi RS e-tron GT -->
+      <article class="car-card" data-category="electric" data-id="6">
+        <div class="card-image-wrap">
+          <img src="https://images.unsplash.com/photo-1606664515524-ed2f786a0bd6?w=800&q=80&auto=format&fit=crop" alt="Audi RS e-tron GT" class="card-img" loading="lazy" />
+          <div class="card-badge electric-badge">Electric</div>
+          <div class="card-overlay"></div>
+        </div>
+        <div class="card-body">
+          <div class="card-brand">Audi</div>
+          <h3 class="card-title">RS e-tron GT</h3>
+          <div class="card-specs">
+            <div class="spec-item"><span class="spec-icon">⚙</span><span class="spec-val">Dual-Motor EV</span></div>
+            <div class="spec-item"><span class="spec-icon">⚡</span><span class="spec-val">637 hp</span></div>
+            <div class="spec-item"><span class="spec-icon">🏁</span><span class="spec-val">3.3s 0–100</span></div>
+            <div class="spec-item"><span class="spec-icon">🔝</span><span class="spec-val">250 km/h</span></div>
+          </div>
+          <div class="card-footer">
+            <span class="card-price">$147,000</span>
+            <button class="btn-details" data-id="6">View Details</button>
+          </div>
+        </div>
+      </article>
+
+      <!-- Card 7: Bentley Continental GT Speed -->
+      <article class="car-card" data-category="supercar" data-id="7">
+        <div class="card-image-wrap">
+          <img src="https://images.unsplash.com/photo-1563720223185-11003d516935?w=800&q=80&auto=format&fit=crop" alt="Bentley Continental GT Speed" class="card-img" loading="lazy" />
+          <div class="card-badge">Supercar</div>
+          <div class="card-overlay"></div>
+        </div>
+        <div class="card-body">
+          <div class="card-brand">Bentley</div>
+          <h3 class="card-title">Continental GT Speed</h3>
+          <div class="card-specs">
+            <div class="spec-item"><span class="spec-icon">⚙</span><span class="spec-val">6.0L W12 Biturbo</span></div>
+            <div class="spec-item"><span class="spec-icon">⚡</span><span class="spec-val">659 hp</span></div>
+            <div class="spec-item"><span class="spec-icon">🏁</span><span class="spec-val">3.6s 0–100</span></div>
+            <div class="spec-item"><span class="spec-icon">🔝</span><span class="spec-val">335 km/h</span></div>
+          </div>
+          <div class="card-footer">
+            <span class="card-price">$298,000</span>
+            <button class="btn-details" data-id="7">View Details</button>
+          </div>
+        </div>
+      </article>
+
+      <!-- Card 8: Mercedes S 680 Maybach -->
+      <article class="car-card" data-category="sedan" data-id="8">
+        <div class="card-image-wrap">
+          <img src="https://images.unsplash.com/photo-1622194992274-9adcbb7e44a7?w=800&q=80&auto=format&fit=crop" alt="Mercedes-Maybach S 680" class="card-img" loading="lazy" />
+          <div class="card-badge sedan-badge">Luxury Sedan</div>
+          <div class="card-overlay"></div>
+        </div>
+        <div class="card-body">
+          <div class="card-brand">Mercedes-Maybach</div>
+          <h3 class="card-title">S 680 4MATIC</h3>
+          <div class="card-specs">
+            <div class="spec-item"><span class="spec-icon">⚙</span><span class="spec-val">6.0L V12 Biturbo</span></div>
+            <div class="spec-item"><span class="spec-icon">⚡</span><span class="spec-val">612 hp</span></div>
+            <div class="spec-item"><span class="spec-icon">🏁</span><span class="spec-val">4.5s 0–100</span></div>
+            <div class="spec-item"><span class="spec-icon">🔝</span><span class="spec-val">250 km/h</span></div>
+          </div>
+          <div class="card-footer">
+            <span class="card-price">$215,000</span>
+            <button class="btn-details" data-id="8">View Details</button>
+          </div>
+        </div>
+      </article>
+
+    </div><!-- /car-grid -->
+  </section>
+
+  <!-- ═══════════════════════════════════════════════════════════════ -->
+  <!--  ABOUT US                                                       -->
+  <!-- ═══════════════════════════════════════════════════════════════ -->
+  <section id="about" class="about-section">
+    <div class="about-inner">
+      <div class="about-image-col reveal-left">
+        <div class="about-img-frame">
+          <img src="https://images.unsplash.com/photo-1580273916550-e323be2ae537?w=900&q=80&auto=format&fit=crop" alt="Sparks Motor Showroom" class="about-img" loading="lazy" />
+          <div class="about-img-glow"></div>
+        </div>
+        <div class="about-badge-float">
+          <span class="badge-year">Est.</span>
+          <span class="badge-num">2009</span>
+        </div>
+      </div>
+      <div class="about-text-col reveal-right">
+        <span class="section-eyebrow">Our Vision</span>
+        <h2 class="section-title">More Than a <span class="accent-text">Showroom</span></h2>
+        <p class="about-body">
+          Sparks Motor was born from an obsession — not with cars, but with what they represent: human ambition distilled into steel, carbon fibre, and raw kinetic energy. Since 2009, we have operated at the intersection of art and engineering, curating the world's most extraordinary vehicles for an exclusive clientele.
+        </p>
+        <p class="about-body">
+          Our team of marque specialists travels globally — Maranello, Stuttgart, Crewe, Palo Alto — to source vehicles that meet our uncompromising standards. Every car on our floor carries a story. We simply make the introduction.
+        </p>
+        <div class="about-pillars">
+          <div class="pillar">
+            <div class="pillar-icon">◈</div>
+            <div class="pillar-text">
+              <strong>Curated Excellence</strong>
+              <p>Only vehicles that pass our rigorous 120-point inspection earn a place in our showroom.</p>
+            </div>
+          </div>
+          <div class="pillar">
+            <div class="pillar-icon">◈</div>
+            <div class="pillar-text">
+              <strong>White-Glove Concierge</strong>
+              <p>A dedicated specialist guides you from initial consultation to final handover, globally.</p>
+            </div>
+          </div>
+          <div class="pillar">
+            <div class="pillar-icon">◈</div>
+            <div class="pillar-text">
+              <strong>Transparent Provenance</strong>
+              <p>Complete service histories, ownership records, and manufacturer certification on every vehicle.</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ═══════════════════════════════════════════════════════════════ -->
+  <!--  CONTACT / FOOTER                                               -->
+  <!-- ═══════════════════════════════════════════════════════════════ -->
+  <footer id="contact" class="footer">
+    <div class="footer-top">
+      <div class="footer-col footer-brand-col reveal-up">
+        <a href="#home" class="nav-logo footer-logo">
+          <span class="logo-spark">⚡</span>
+          <span class="logo-text">SPARKS<em>MOTOR</em></span>
+        </a>
+        <p class="footer-tagline">The world's finest automobiles, delivered with unparalleled service.</p>
+        <div class="social-links">
+          <a href="#" class="social-btn" aria-label="Instagram">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><rect x="2" y="2" width="20" height="20" rx="5" ry="5"/><path d="M16 11.37A4 4 0 1 1 12.63 8 4 4 0 0 1 16 11.37z"/><line x1="17.5" y1="6.5" x2="17.51" y2="6.5"/></svg>
+          </a>
+          <a href="#" class="social-btn" aria-label="YouTube">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M22.54 6.42a2.78 2.78 0 0 0-1.95-1.97C18.88 4 12 4 12 4s-6.88 0-8.59.45A2.78 2.78 0 0 0 1.46 6.42 29 29 0 0 0 1 12a29 29 0 0 0 .46 5.58A2.78 2.78 0 0 0 3.41 19.6C5.12 20 12 20 12 20s6.88 0 8.59-.4a2.78 2.78 0 0 0 1.95-1.97A29 29 0 0 0 23 12a29 29 0 0 0-.46-5.58z"/><polygon points="9.75 15.02 15.5 12 9.75 8.98 9.75 15.02"/></svg>
+          </a>
+          <a href="#" class="social-btn" aria-label="LinkedIn">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M16 8a6 6 0 0 1 6 6v7h-4v-7a2 2 0 0 0-2-2 2 2 0 0 0-2 2v7h-4v-7a6 6 0 0 1 6-6z"/><rect x="2" y="9" width="4" height="12"/><circle cx="4" cy="4" r="2"/></svg>
+          </a>
+          <a href="#" class="social-btn" aria-label="X / Twitter">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M4 4l16 16M4 20L20 4"/></svg>
+          </a>
+        </div>
+      </div>
+
+      <div class="footer-col reveal-up delay-1">
+        <h4 class="footer-heading">Quick Links</h4>
+        <ul class="footer-links">
+          <li><a href="#home">Home</a></li>
+          <li><a href="#showroom">Showroom</a></li>
+          <li><a href="#about">About Us</a></li>
+          <li><a href="#contact">Contact</a></li>
+        </ul>
+      </div>
+
+      <div class="footer-col reveal-up delay-2">
+        <h4 class="footer-heading">Contact Us</h4>
+        <ul class="footer-contact-list">
+          <li>
+            <svg class="contact-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"/><circle cx="12" cy="10" r="3"/></svg>
+            <span>Sparks Tower, Suite 101<br/>Automotive District, Dubai, UAE</span>
+          </li>
+          <li>
+            <svg class="contact-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07A19.5 19.5 0 0 1 4.69 12 19.79 19.79 0 0 1 1.62 3.38 2 2 0 0 1 3.59 1h3a2 2 0 0 1 2 1.72c.127.96.361 1.903.7 2.81a2 2 0 0 1-.45 2.11L7.91 8.56a16 16 0 0 0 6 6l.94-.94a2 2 0 0 1 2.11-.45c.907.339 1.85.573 2.81.7A2 2 0 0 1 21.73 16a2 2 0 0 1 .27.92z"/></svg>
+            <span><a href="tel:+12345678901">+1 234 567 890</a></span>
+          </li>
+          <li>
+            <svg class="contact-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z"/><polyline points="22,6 12,13 2,6"/></svg>
+            <span><a href="mailto:info@sparksmotor.com">info@sparksmotor.com</a></span>
+          </li>
+          <li>
+            <svg class="contact-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><circle cx="12" cy="12" r="10"/><polyline points="12 6 12 12 16 14"/></svg>
+            <span>Mon–Sat: 9:00 AM – 8:00 PM<br/>Sunday: By Appointment Only</span>
+          </li>
+        </ul>
+      </div>
+
+      <div class="footer-col map-col reveal-up delay-3">
+        <h4 class="footer-heading">Find Us</h4>
+        <div class="map-container">
+          <iframe
+            src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3610.178474095892!2d55.2707830153957!3d25.197197983896325!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x3e5f43348a67e24b%3A0xff45e502e1cbb7e2!2sBurj%20Khalifa!5e0!3m2!1sen!2sus!4v1621234567890!5m2!1sen!2sus"
+            width="100%"
+            height="200"
+            style="border:0;"
+            allowfullscreen=""
+            loading="lazy"
+            referrerpolicy="no-referrer-when-downgrade"
+            title="Sparks Motor Location"
+          ></iframe>
+          <div class="map-glow"></div>
+        </div>
+      </div>
+    </div>
+
+    <div class="footer-bottom">
+      <p>© 2026 Sparks Motor. All rights reserved. Crafted for connoisseurs.</p>
+      <div class="footer-legal">
+        <a href="#">Privacy Policy</a>
+        <span>·</span>
+        <a href="#">Terms of Use</a>
+      </div>
+    </div>
+  </footer>
+
+  <!-- ═══════════════════════════════════════════════════════════════ -->
+  <!--  CAR DETAIL MODAL                                               -->
+  <!-- ═══════════════════════════════════════════════════════════════ -->
+  <div class="modal-overlay" id="modalOverlay">
+    <div class="modal" id="carModal" role="dialog" aria-modal="true">
+      <button class="modal-close" id="modalClose" aria-label="Close modal">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M18 6L6 18M6 6l12 12"/></svg>
+      </button>
+      <div class="modal-image-wrap">
+        <img src="" alt="" class="modal-img" id="modalImg" />
+        <div class="modal-img-overlay"></div>
+        <div class="modal-badge" id="modalBadge"></div>
+      </div>
+      <div class="modal-content">
+        <div class="modal-header">
+          <div>
+            <p class="modal-brand" id="modalBrand"></p>
+            <h2 class="modal-title" id="modalTitle"></h2>
+          </div>
+          <div class="modal-price" id="modalPrice"></div>
+        </div>
+        <p class="modal-desc" id="modalDesc"></p>
+        <div class="modal-specs-grid" id="modalSpecs"></div>
+        <div class="modal-actions">
+          <button class="btn-primary modal-cta" id="requestCallbackBtn">
+            Request Call Back
+            <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07A19.5 19.5 0 0 1 4.69 12 19.79 19.79 0 0 1 1.62 3.38 2 2 0 0 1 3.59 1h3a2 2 0 0 1 2 1.72c.127.96.361 1.903.7 2.81a2 2 0 0 1-.45 2.11L7.91 8.56a16 16 0 0 0 6 6l.94-.94a2 2 0 0 1 2.11-.45c.907.339 1.85.573 2.81.7A2 2 0 0 1 21.73 16a2 2 0 0 1 .27.92z"/></svg>
+          </button>
+          <button class="btn-ghost modal-ghost" id="modalCloseBtn">Close</button>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- ═══════════════════════════════════════════════════════════════ -->
+  <!--  BOOKING MODAL                                                  -->
+  <!-- ═══════════════════════════════════════════════════════════════ -->
+  <div class="modal-overlay" id="bookingOverlay">
+    <div class="modal booking-modal" id="bookingModal" role="dialog" aria-modal="true" aria-labelledby="bookingTitle">
+      <button class="modal-close" id="bookingClose" aria-label="Close booking">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M18 6L6 18M6 6l12 12"/></svg>
+      </button>
+
+      <!-- Step 1: Form -->
+      <div id="bookingStep1">
+        <div class="booking-header">
+          <span class="logo-spark" style="font-size:1.6rem;filter:drop-shadow(0 0 10px var(--cyan))">⚡</span>
+          <div>
+            <p class="booking-eyebrow">Sparks Motor</p>
+            <h2 class="booking-title" id="bookingTitle">Book a Showroom Visit</h2>
+          </div>
+        </div>
+        <p class="booking-sub">Fill in your details and we'll send you a confirmation via WhatsApp instantly.</p>
+
+        <div class="booking-form" id="bookingForm">
+          <div class="form-row">
+            <div class="form-group">
+              <label class="form-label" for="bkName">Full Name <span class="req">*</span></label>
+              <input type="text" id="bkName" class="form-input" placeholder="e.g. Ahmed Hassan" autocomplete="name" />
+            </div>
+            <div class="form-group">
+              <label class="form-label" for="bkPhone">Your WhatsApp Number <span class="req">*</span></label>
+              <input type="tel" id="bkPhone" class="form-input" placeholder="e.g. +20 123 456 7890" autocomplete="tel" />
+            </div>
+          </div>
+          <div class="form-row">
+            <div class="form-group">
+              <label class="form-label" for="bkCar">Car of Interest <span class="req">*</span></label>
+              <select id="bkCar" class="form-input form-select">
+                <option value="">— Select a vehicle —</option>
+                <option>Porsche 911 Turbo S — $230,000</option>
+                <option>Tesla Model S Plaid — $90,000</option>
+                <option>Lamborghini Urus S — $240,000</option>
+                <option>Mercedes-AMG G 63 — $180,000</option>
+                <option>BMW i7 M70 xDrive — $168,000</option>
+                <option>Audi RS e-tron GT — $147,000</option>
+                <option>Bentley Continental GT Speed — $298,000</option>
+                <option>Mercedes-Maybach S 680 — $215,000</option>
+                <option>General Enquiry / Other</option>
+              </select>
+            </div>
+            <div class="form-group">
+              <label class="form-label" for="bkDate">Preferred Visit Date <span class="req">*</span></label>
+              <input type="date" id="bkDate" class="form-input" />
+            </div>
+          </div>
+          <div class="form-row">
+            <div class="form-group">
+              <label class="form-label" for="bkTime">Preferred Time</label>
+              <select id="bkTime" class="form-input form-select">
+                <option value="">— Select a time slot —</option>
+                <option>9:00 AM – 10:00 AM</option>
+                <option>10:00 AM – 11:00 AM</option>
+                <option>11:00 AM – 12:00 PM</option>
+                <option>12:00 PM – 1:00 PM</option>
+                <option>2:00 PM – 3:00 PM</option>
+                <option>3:00 PM – 4:00 PM</option>
+                <option>4:00 PM – 5:00 PM</option>
+                <option>5:00 PM – 6:00 PM</option>
+              </select>
+            </div>
+            <div class="form-group">
+              <label class="form-label" for="bkPurpose">Purpose of Visit</label>
+              <select id="bkPurpose" class="form-input form-select">
+                <option value="">— Select purpose —</option>
+                <option>Test Drive</option>
+                <option>Purchase Enquiry</option>
+                <option>Financing Consultation</option>
+                <option>Trade-In Valuation</option>
+                <option>General Viewing</option>
+              </select>
+            </div>
+          </div>
+          <div class="form-group full-width">
+            <label class="form-label" for="bkNotes">Additional Notes</label>
+            <textarea id="bkNotes" class="form-input form-textarea" placeholder="Any specific requirements, colour preferences, or questions..."></textarea>
+          </div>
+
+          <p class="form-error" id="formError"></p>
+
+          <button class="btn-primary booking-submit-btn" id="bookingSubmit">
+            <svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347z"/><path d="M11.999 1C5.926 1 1 5.924 1 11.995c0 2.122.558 4.107 1.528 5.828L1 23l5.335-1.499A10.947 10.947 0 0 0 12 23c6.072 0 11-4.925 11-10.995S18.072 1 11.999 1z"/></svg>
+            Send via WhatsApp
+          </button>
+        </div>
+      </div>
+
+      <!-- Step 2: Confirmation -->
+      <div id="bookingStep2" style="display:none;" class="booking-confirm">
+        <div class="confirm-icon">✅</div>
+        <h2 class="booking-title">Booking Sent!</h2>
+        <p class="booking-sub" id="confirmText"></p>
+        <div class="confirm-details" id="confirmDetails"></div>
+        <p class="booking-sub" style="margin-top:16px;font-size:.82rem;color:var(--silver-dim)">Your booking details have been sent to our team on WhatsApp. We'll confirm your appointment within 30 minutes.</p>
+        <button class="btn-primary" id="bookingDone" style="margin-top:28px;width:100%;justify-content:center;">
+          Done
+        </button>
+      </div>
+
+    </div>
+  </div>
+
+  <!-- Back to top -->
+  <button class="back-to-top" id="backToTop" aria-label="Back to top">
+    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><path d="M18 15l-6-6-6 6"/></svg>
+  </button>
+
+  <script src="script.js"></script>
+</body>
+</html>
